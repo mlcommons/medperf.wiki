@@ -7,7 +7,7 @@
 * DKFZ registers the reference benchmark pipeline and test dataset
 * Evaluating hospitals register their datasets
 * Evaluating hospitals run the test pipeline against their data to test compatibility/compute resources
-* Competitors implement MLCubes according to template provided (David Jurado transferred ownership to Max)
+* Competitors implement MLCubes according to [template](https://github.com/mlcommons/mlcube_examples/tree/master/fets/model) provided
 * Competitors submit their MLCubes to DKFZ via Synapse
 * DKFZ evaluates submissions for compliance, hosts and registers them
 * MedPerf team provides script to evaluating hospitals to download and verify submissions
