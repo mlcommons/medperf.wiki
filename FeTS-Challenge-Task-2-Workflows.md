@@ -21,7 +21,7 @@
 * Create FeTS Challenge Benchmark (expand this)
 * Collect submissions
 * Vet submissions
-** test
+  * test
 
 FeTS Organizers
 Acting as MLCube Owners
