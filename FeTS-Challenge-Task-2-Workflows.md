@@ -19,6 +19,7 @@
 
 * Work with MLCube and MedPerf teams to create competitor instructions and materials
 * Create DKFZ medperf account
+* Collect MedPerf account names from evaluating hospitals and pass list to MedPerf admins
 * Create FeTS Challenge Benchmark (expand this)
   * Host benchmark mlcubes
 * Collect submissions
@@ -34,9 +35,10 @@
 ## Evaluating Hospitals
 * Gather their QC'd/labeled data onto one system, in file structure defined by DKFZ
 * Download FeTS Challenge package (includes MedPerf, extra scripts, scripts can download benchmark cubes)
-* Create MedPerf user accounts (will function as data owners)
+* Provide DKFZ desired MedPerf user account name
+* Receive account name and password from MedPerf admins (via DKFZ??)
 * Test MedPerf login
-* Change user password
+* Change user password (password change API required)
 * Use script to download and verify reference mlcubes
 * Test Benchmark reference pipeline
   * check for correct use of GPU
@@ -53,3 +55,11 @@
 * Optionally test with MedPerf offline mode
 * Upload MLCube to synapse
 * Respond to any issues found by DKFZ in vetting stage.
+
+## MedPerf Team
+* Create FeTS Challenge MedPerf server instance
+* Create additional admin accounts
+* Create DKFZ account (or is this a shared FeTS organizer account?)
+* Receive account names for Evaluating Hospitals
+* Create Evaluating Hospital accounts
+* Send temporary passwords to Evaluating Hospitals (via DKFZ??)
