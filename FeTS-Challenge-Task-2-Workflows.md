@@ -1,22 +1,27 @@
 # Overview
 * Evaluating hospitals create MedPerf accounts.
 * Evaluating hospitals are the data owners.
-* DKFZ (Max) is a benchmark owner and model owner
-* MLCommons (Alejandro, Johnu, Micah) are admins
+* DKFZ has an account and is a benchmark owner and model owner
+* MLCommons are admins (Alejandro, Johnu, Micah) 
 * FeTS challenge has it's own dedicated MedPerf server (www.medperf.org/fets or similar)
 * DKFZ registers the reference benchmark pipeline and test dataset
 * Evaluating hospitals register their datasets
 * Evaluating hospitals run the test pipeline against their data to test compatibility/compute resources
 * Competitors implement MLCubes according to template provided (David Jurado transferred ownership to Max)
 * Competitors submit their MLCubes to DKFZ via Synapse
-* DKFZ evaluates submissions for compliance
-> First, TFDA checks for security issues
-Second, MedPerf compliance test is used for compatibility
-Compliant submissions are registered with MedPerf by DKFZ, and associated with the challenge benchmark
-Once competitors submissions are registered and associated, Silos run the benchmark for each submission and upload the results to MedPerf
-DKFZ can view the results in MedPerf for scoring and analysis
-Results contain the metrics, pre-defined additional statistics, MedPerf username of data owner, MedPerf username of benchmark/model owner (DKFZ)
-User Flows
+* DKFZ evaluates submissions for compliance, hosts and registers them
+* MedPerf team provides script to evaluating hospitals to download and verify submissions
+* MedPerf team provides script to evaluating hospitals to run each model in the benchmark (results are not uploaded at this point)
+* Evaluating sites (optionally) review and upload all results
+* DKFZ can view the results in MedPerf for scoring and analysis
+
+## DKFZ
+
+* Create DKFZ medperf account
+* Create FeTS Challenge Benchmark (expand this)
+* Collect submissions
+* Vet submissions
+** test
 
 FeTS Organizers
 Acting as MLCube Owners
