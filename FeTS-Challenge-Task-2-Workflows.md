@@ -17,54 +17,39 @@
 
 ## DKFZ
 
+* Work with MLCube and MedPerf teams to create competitor instructions and materials
 * Create DKFZ medperf account
 * Create FeTS Challenge Benchmark (expand this)
+  * Host benchmark mlcubes
 * Collect submissions
 * Vet submissions
-  * test
+  * For non-compliant submissions, contact competitors as able
+* Host submissions
+* Register submissions in MedPerf
+* Associate submissions to the benchmark
+* Send list of submission URLs and hashes to MedPerf team
+* Wait for results
+* Analyze results in MedPerf to determine challenge outcome
 
-FeTS Organizers
-Acting as MLCube Owners
-Via client or website?
-Create user account(s)
-For each of [Data preparation, reference model, metrics] cubes:
-Author cube
-Check in github files
-Upload image to hosting site
-Upload any tarballs
-Register with MedPerf
+## Evaluating Hospitals
+* Gather their QC'd/labeled data onto one system, in file structure defined by DKFZ
+* Download FeTS Challenge package (includes MedPerf, extra scripts, scripts can download benchmark cubes)
+* Create MedPerf user accounts (will function as data owners)
+* Test MedPerf login
+* Change user password
+* Use script to download and verify reference mlcubes
+* Test Benchmark reference pipeline
+  * check for correct use of GPU
+* Run data preparation step and register with medperf
+* Request benchmark association (this exercises full pipeline on their data)
+* Use script to download and verify all competitor MLCubes
+* Use script to evaluate all competitor MLCubes. Results are not uploaded in this step.
+* Sanity check results to ensure no leaked information
+* Use script to upload results to MedPerf
 
-Acting as Benchmark Owners
-Via client or website?
-Create and configure FeTS Challenge 2022 Benchmark:
-…
-Upload and register compatibility test dataset
-Approve/Request dataset associations from Hospital Evaluators
-
-Hospital Evaluators
-Acting as Data Owners
-Create user accounts
-Download medperf client
-Follow benchmark instructions on how to structure raw data on disk
-Use client to prepare, approve and register dataset
-Request dataset association with benchmark
-Runs sanity test against reference pipeline
-… time passes
-For each competitor model:
-Download and approve model
-How to streamline? Enable processing all models?
-Run benchmark pipeline using model
-Approve and upload results
-
-Competitors
-Acting as MLCube Owners
-Create competition model
-Create user accounts
-Download medperf client
-Prepare and register Cube
-Put model in cube
-Check in github files
-Upload image to hosting site (provided somehow??)
-Register with MedPerf
-Request model association with benchmark
-Runs sanity test against reference pipeline
+## Competitors
+* Download MLCube template and instructions
+* Create MLCube for their model
+* Optionally test with MedPerf offline mode
+* Upload MLCube to synapse
+* Respond to any issues found by DKFZ in vetting stage.
