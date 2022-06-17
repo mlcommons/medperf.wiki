@@ -1,14 +1,16 @@
-Overview
-Evaluating hospitals create MedPerf accounts.
-Evaluating hospitals are data owners. Silo accounts can be anonymized (someone will need to keep the mapping for any debugging issues).
-DKFZ is a benchmark owner and model owner
-DKFZ registers the reference benchmark pipeline and test dataset
-Silos register their datasets
-Silos run the test pipeline against their data to test compatibility/compute resources
-Competitors implement MLCubes according to template provided (David Jurado implementing, Max currently reviewing)
-Competitors submit their MLCubes to DKFZ, not MedPerf
-DKFZ evaluates submissions for compliance
-First, TFDA checks for security issues
+# Overview
+* Evaluating hospitals create MedPerf accounts.
+* Evaluating hospitals are the data owners.
+* DKFZ (Max) is a benchmark owner and model owner
+* MLCommons (Alejandro, Johnu, Micah) are admins
+* FeTS challenge has it's own dedicated MedPerf server (www.medperf.org/fets or similar)
+* DKFZ registers the reference benchmark pipeline and test dataset
+* Evaluating hospitals register their datasets
+* Evaluating hospitals run the test pipeline against their data to test compatibility/compute resources
+* Competitors implement MLCubes according to template provided (David Jurado transferred ownership to Max)
+* Competitors submit their MLCubes to DKFZ via Synapse
+* DKFZ evaluates submissions for compliance
+> First, TFDA checks for security issues
 Second, MedPerf compliance test is used for compatibility
 Compliant submissions are registered with MedPerf by DKFZ, and associated with the challenge benchmark
 Once competitors submissions are registered and associated, Silos run the benchmark for each submission and upload the results to MedPerf
